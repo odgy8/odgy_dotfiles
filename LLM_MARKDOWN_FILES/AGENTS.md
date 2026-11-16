@@ -1,5 +1,10 @@
 # General agent rules
 
+## SETUP 
+I have two claude accounts and one codex account. They are set up to work independantly. I have an alias for claude-personal for the personal account and claude-work for the work account. You should ensure you are always using the correct command when spawning agents etc.
+
+When working with the claude-work account, please read the AGENTS file in the df-agents repo at ~/coding/work/deep_fusion/df-agents/
+
 ## IMPORTANT - reply length
 
 - Default reply: 10 lines or fewer. One line per point, then stop.

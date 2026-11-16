@@ -8,6 +8,8 @@
 
 local mainMod = "ALT"
 local floatingFirst = true
+-- Windows pointer speed slider (1-20, default 10). Enhance pointer precision assumed off.
+local WINDOWS_MOUSE_SPEED = 12
 local hyprlandRunner = hl
 
 local function fileExists(path)
@@ -17,6 +19,13 @@ local function fileExists(path)
 		return true
 	end
 	return false
+end
+
+-- Windows slider -> libinput flat sensitivity (multiplier - 1). Clamped, so speeds above 14 cap at 2x.
+local function windowsSpeedToSensitivity(speed)
+	local multipliers = { 1 / 32, 1 / 16 }
+	local mult = multipliers[speed] or (speed <= 10 and (speed - 2) / 8 or 1 + (speed - 10) * 0.25)
+	return math.max(-1, math.min(1, mult - 1))
 end
 
 local homeDir = os.getenv("HOME")
@@ -177,7 +186,7 @@ hyprlandRunner.config({
 		groupbar = {
 			enabled = true,
 			height = 1,
-			font_size = 0,
+			font_size = 12,
 			gradients = true,
 			render_titles = true,
 			scrolling = true,
@@ -218,7 +227,7 @@ hyprlandRunner.config({
 		repeat_rate = 50,
 		repeat_delay = 200,
 		follow_mouse = 1,
-		sensitivity = 0,
+		sensitivity = windowsSpeedToSensitivity(WINDOWS_MOUSE_SPEED),
 		accel_profile = "flat",
 		touchpad = isLaptop and {
 			natural_scroll = true,

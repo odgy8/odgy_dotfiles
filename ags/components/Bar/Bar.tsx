@@ -1,6 +1,6 @@
 // Package imports
 import { Astal, Gdk } from "ags/gtk4";
-import { type Setter } from "ags";
+import { type Setter, createComputed } from "ags";
 
 // Style imports
 import BarCss from "./Bar.css";
@@ -13,6 +13,8 @@ import { sourceMute, toggleDefaultSourceMute } from "../Volume/volumeControl";
 import DiskWarning from "./DiskWarning";
 import MediaButton from "../Media/MediaButton";
 import { DISK_CRITICAL_PERCENT, diskUsedPercent } from "./diskUsage";
+import ClaudeAlert from "./ClaudeAlert";
+import { STALE_MINUTES, claudeAlert, heartbeatAge } from "./alertFlag";
 import RecordingIndicator from "../Capture/RecordingIndicator";
 import PrivacyIndicator from "../Privacy/PrivacyIndicator";
 import DivergeNow from "../Diverge/DivergeNow";
@@ -79,7 +81,9 @@ export default function Bar({
         <Clock />
       </button>
 
-      <MediaButton onClicked={() => setIsMediaOpen(true)} />
+      {connector !== "HDMI-A-1" && (
+        <MediaButton onClicked={() => setIsMediaOpen(true)} />
+      )}
 
       <button class="bar-tray-btn" onClicked={() => setIsCenterTrayOpen(true)}>
         <label label="󰀻" />
@@ -89,6 +93,8 @@ export default function Bar({
 
   const RightSection = () => (
     <box spacing={8}>
+      <ClaudeAlert />
+
       <DiskWarning />
 
       <PrivacyIndicator />
@@ -143,10 +149,12 @@ export default function Bar({
       visible
       monitor={monitor}
       anchor={anchor.TOP | anchor.LEFT | anchor.RIGHT}
-      class={diskUsedPercent.as((p) =>
-        p >= DISK_CRITICAL_PERCENT
+      class={createComputed(() =>
+        diskUsedPercent() >= DISK_CRITICAL_PERCENT || claudeAlert() !== ""
           ? "bar bar-container disk-critical"
-          : "bar bar-container",
+          : heartbeatAge() >= STALE_MINUTES
+            ? "bar bar-container monitor-stale"
+            : "bar bar-container",
       )}
       exclusivity={exlusivity.EXCLUSIVE}
     >

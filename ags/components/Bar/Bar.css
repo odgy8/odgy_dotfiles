@@ -20,8 +20,26 @@ button.workspace.active {
   border-bottom: 5px solid transparent;
 }
 
+.bar-container.monitor-stale {
+  border-bottom-color: #f59e0b;
+}
+
 .bar-container.disk-critical {
   border-bottom-color: #e23c3c;
+}
+
+.monitor-dot {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #30a46c;
+  font-size: 0.7rem;
+  min-height: 28px;
+  padding: 0 4px;
+}
+
+.monitor-dot.stale {
+  color: #f59e0b;
 }
 
 .disk-warning-btn {

@@ -139,9 +139,22 @@ function M.paste()
 	if not text then
 		return
 	end
+
+	local lines = vim.split(text, "\n")
+	if lines[1] and lines[1]:match("^~~~+$") then
+		table.remove(lines, 1)
+	end
+	while #lines > 0 and lines[#lines]:match("^%s*$") do
+		table.remove(lines)
+	end
+	if lines[#lines] and lines[#lines]:match("^~~~+$") then
+		table.remove(lines)
+	end
+
+	text = table.concat(lines, "\n")
 	vim.fn.setreg('"', text)
 	vim.fn.setreg("+", text)
-	vim.api.nvim_put(vim.split(text, "\n"), "l", true, true)
+	vim.api.nvim_put(lines, "l", true, true)
 end
 
 return M
