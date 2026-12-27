@@ -1,0 +1,707 @@
+{
+    "state": {
+        "A00SA3462JIYPH": {
+            "buttons": {
+                "0": {
+                    "0": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/vecteezy_youtube-music-icon_17396813.png",
+                                "keys": "",
+                                "write": "",
+                                "command": "playerctl -p chromium play-pause",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#c30d10"
+                            }
+                        }
+                    },
+                    "1": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/brave-browser-icon.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/app-mute-toggle Brave",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 2,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#ff631c"
+                            },
+                            "1": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/volume-mute.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/app-mute-toggle Brave",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 1,
+                                "text_vertical_align": "",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#ff0004"
+                            }
+                        }
+                    },
+                    "2": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Lights",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/lightbulb.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "",
+                                "brightness_change": 0,
+                                "switch_page": 2,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#000000",
+                                "font_size": 14,
+                                "background_color": "#f5b700"
+                            }
+                        }
+                    },
+                    "3": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/ear-listen.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-default-sink alsa_output.usb-Logitech_PRO_X_2_LIGHTSPEED_0000000000000000-00.analog-stereo",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 2,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#00ca00"
+                            },
+                            "1": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/headphones.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-default-sink bluez_output.41_42_FE_3A_F5_B4.1",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 1,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#00a4b6"
+                            }
+                        }
+                    },
+                    "4": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/microphone-lines.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 2,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#00ca00"
+                            },
+                            "1": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/microphone-lines-slash.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 1,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#d10000"
+                            }
+                        }
+                    },
+                    "5": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-up.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/app-volume com.github.th-ch.youtube-music +5%",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#c30d10"
+                            }
+                        }
+                    },
+                    "6": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-up.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/app-volume Brave +5%",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#ff631c"
+                            }
+                        }
+                    },
+                    "7": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/backward.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "playerctl previous",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#00c4ff"
+                            }
+                        }
+                    },
+                    "8": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/volume-up.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 2,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#00ca00"
+                            },
+                            "1": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/volume-mute.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 1,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#d10000"
+                            }
+                        }
+                    },
+                    "9": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/plus.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#55ff7f"
+                            }
+                        }
+                    },
+                    "10": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-down.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/app-volume com.github.th-ch.youtube-music -5%",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#c30d10"
+                            }
+                        }
+                    },
+                    "11": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-down.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/app-volume Brave -5%",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#ff631c"
+                            }
+                        }
+                    },
+                    "12": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/forward.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "playerctl next",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "",
+                                "text_horizontal_align": "",
+                                "font": "",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#00c4ff"
+                            }
+                        }
+                    },
+                    "13": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/play.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "playerctl play-pause",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 2,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#00ca00"
+                            },
+                            "1": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/pause.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "playerctl play-pause",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 1,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#d10000"
+                            }
+                        }
+                    },
+                    "14": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/minus.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "pactl set-sink-volume @DEFAULT_SINK@ -5%",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "middle-bottom",
+                                "text_horizontal_align": "right",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "",
+                                "font_size": 0,
+                                "background_color": "#ff5500"
+                            }
+                        }
+                    }
+                },
+                "1": {
+                    "0": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Back",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-left.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "",
+                                "brightness_change": 0,
+                                "switch_page": 1,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#444444"
+                            }
+                        }
+                    },
+                    "1": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Power",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/power-off.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --toggle",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#1f7a1f"
+                            }
+                        }
+                    },
+                    "2": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Bright +",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/plus.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --brightness +10",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#000000",
+                                "font_size": 14,
+                                "background_color": "#d9a400"
+                            }
+                        }
+                    },
+                    "3": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Bright -",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/minus.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --brightness -10",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#8a6800"
+                            }
+                        }
+                    },
+                    "4": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Focus",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/bullseye.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --preset focus",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#000000",
+                                "font_size": 14,
+                                "background_color": "#cfe8ff"
+                            }
+                        }
+                    },
+                    "5": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Pink",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/circle.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --rgb 255,20,147",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#ff1493"
+                            }
+                        }
+                    },
+                    "6": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Blue",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/circle.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --rgb 0,0,255",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#0000ff"
+                            }
+                        }
+                    },
+                    "7": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Green",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/circle.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --rgb 0,255,0",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#000000",
+                                "font_size": 14,
+                                "background_color": "#00b300"
+                            }
+                        }
+                    },
+                    "8": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Orange",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/circle.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --rgb 255,120,0",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#000000",
+                                "font_size": 14,
+                                "background_color": "#ff7800"
+                            }
+                        }
+                    },
+                    "9": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Gaming",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/gamepad.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --preset gaming",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#8a2be2"
+                            }
+                        }
+                    },
+                    "10": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Warm",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/sun.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --preset warm",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#000000",
+                                "font_size": 14,
+                                "background_color": "#ffb46b"
+                            }
+                        }
+                    },
+                    "11": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Relax",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/couch.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --preset relax",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#000000",
+                                "font_size": 14,
+                                "background_color": "#ff8f3f"
+                            }
+                        }
+                    },
+                    "12": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Night",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/moon.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --preset nightlight",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#5a2d0c"
+                            }
+                        }
+                    },
+                    "13": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Rainbow",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/rainbow.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-ctl set office --scene 4 --speed 30",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#303030"
+                            }
+                        }
+                    }
+                }
+            },
+            "display_timeout": 1800,
+            "brightness": 99,
+            "brightness_dimmed": 23,
+            "rotation": 0,
+            "page": 1
+        }
+    },
+    "streamdeck_ui_version": 2
+}

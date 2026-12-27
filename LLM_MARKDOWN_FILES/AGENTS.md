@@ -32,7 +32,6 @@ When working with the claude-work account, please read the AGENTS file in the df
 ## Format (applies to the short reply, not licence to write a long one)
 
 9. Number every list - "1 - ", "2 - ". More than one list in a reply: letter them too (a1, a2 / b1, b2) so "2 - no" is never ambiguous.
-10. A few solid lines of ~ above and below your prose, so I can tell your words from tool output.
 11. Every assumption goes in a table at the end: Assumption | Why I made it | What changes if it's wrong. Only include the table when I actually need to be aware of something. No assumptions: one line saying so, or nothing.
 
 ## Comments and docstrings

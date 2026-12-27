@@ -8,10 +8,10 @@
                         "states": {
                             "0": {
                                 "text": "",
-                                "icon": "",
+                                "icon": "/home/sam/Pictures/icons/vecteezy_youtube-music-icon_17396813.png",
                                 "keys": "",
                                 "write": "",
-                                "command": "",
+                                "command": "playerctl -p chromium play-pause",
                                 "brightness_change": 0,
                                 "switch_page": 0,
                                 "switch_state": 0,
@@ -20,7 +20,7 @@
                                 "font": "",
                                 "font_color": "",
                                 "font_size": 0,
-                                "background_color": ""
+                                "background_color": "#c30d10"
                             }
                         }
                     },
@@ -65,20 +65,20 @@
                         "state": 0,
                         "states": {
                             "0": {
-                                "text": "",
-                                "icon": "",
+                                "text": "Lights",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/lightbulb.svg",
                                 "keys": "",
                                 "write": "",
-                                "command": "",
+                                "command": "/home/sam/.local/bin/lights-deck-sync",
                                 "brightness_change": 0,
-                                "switch_page": 0,
+                                "switch_page": 2,
                                 "switch_state": 0,
-                                "text_vertical_align": "",
-                                "text_horizontal_align": "",
-                                "font": "",
-                                "font_color": "",
-                                "font_size": 0,
-                                "background_color": ""
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#f5b700"
                             }
                         }
                     },
@@ -90,7 +90,7 @@
                                 "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/ear-listen.svg",
                                 "keys": "",
                                 "write": "",
-                                "command": "pactl set-default-sink alsa_output.usb-SteelSeries_Arctis_Pro_Wireless-00.stereo-game",
+                                "command": "pactl set-default-sink alsa_output.usb-Logitech_PRO_X_2_LIGHTSPEED_0000000000000000-00.analog-stereo",
                                 "brightness_change": 0,
                                 "switch_page": 0,
                                 "switch_state": 2,
@@ -106,7 +106,7 @@
                                 "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/headphones.svg",
                                 "keys": "",
                                 "write": "",
-                                "command": "pactl set-default-sink alsa_output.pci-0000_0c_00.4.analog-stereo",
+                                "command": "pactl set-default-sink bluez_output.41_42_FE_3A_F5_B4.1",
                                 "brightness_change": 0,
                                 "switch_page": 0,
                                 "switch_state": 1,
@@ -120,7 +120,7 @@
                         }
                     },
                     "4": {
-                        "state": 0,
+                        "state": 1,
                         "states": {
                             "0": {
                                 "text": "",
@@ -161,10 +161,10 @@
                         "states": {
                             "0": {
                                 "text": "",
-                                "icon": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-up.svg",
                                 "keys": "",
                                 "write": "",
-                                "command": "",
+                                "command": "/home/sam/.local/bin/app-volume com.github.th-ch.youtube-music +5%",
                                 "brightness_change": 0,
                                 "switch_page": 0,
                                 "switch_state": 0,
@@ -173,7 +173,7 @@
                                 "font": "",
                                 "font_color": "",
                                 "font_size": 0,
-                                "background_color": ""
+                                "background_color": "#c30d10"
                             }
                         }
                     },
@@ -282,10 +282,10 @@
                         "states": {
                             "0": {
                                 "text": "",
-                                "icon": "",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-down.svg",
                                 "keys": "",
                                 "write": "",
-                                "command": "",
+                                "command": "/home/sam/.local/bin/app-volume com.github.th-ch.youtube-music -5%",
                                 "brightness_change": 0,
                                 "switch_page": 0,
                                 "switch_state": 0,
@@ -294,7 +294,7 @@
                                 "font": "",
                                 "font_color": "",
                                 "font_size": 0,
-                                "background_color": ""
+                                "background_color": "#c30d10"
                             }
                         }
                     },
@@ -395,6 +395,323 @@
                                 "font_color": "",
                                 "font_size": 0,
                                 "background_color": "#ff5500"
+                            }
+                        }
+                    }
+                },
+                "1": {
+                    "0": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Back",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/arrow-left.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "",
+                                "brightness_change": 0,
+                                "switch_page": 1,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#444444"
+                            }
+                        }
+                    },
+                    "1": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Power",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/power-off.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --toggle; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#1f7a1f"
+                            }
+                        }
+                    },
+                    "2": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Gaming",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/gamepad.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --preset gaming; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#8a2be2"
+                            }
+                        }
+                    },
+                    "3": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Warm",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/sun.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --preset warm; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#ffb46b"
+                            }
+                        }
+                    },
+                    "4": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Focus",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/bullseye.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --preset focus; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#cfe8ff"
+                            }
+                        }
+                    },
+                    "5": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Orange",
+                                "icon": "",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --rgb 255,120,0; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#ff7800"
+                            }
+                        }
+                    },
+                    "6": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Blue",
+                                "icon": "",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --rgb 0,0,255; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#0000ff"
+                            }
+                        }
+                    },
+                    "7": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Green",
+                                "icon": "",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --rgb 0,255,0; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#00ff00"
+                            }
+                        }
+                    },
+                    "8": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Pink",
+                                "icon": "",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --rgb 255,20,147; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#ff1493"
+                            }
+                        }
+                    },
+                    "9": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Bright +",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/plus.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --brightness +10; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#d9a400"
+                            }
+                        }
+                    },
+                    "10": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Relax",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/couch.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --preset relax; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#ff8f3f"
+                            }
+                        }
+                    },
+                    "11": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Night",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/moon.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --preset nightlight; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#5a2d0c"
+                            }
+                        }
+                    },
+                    "12": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Rainbow",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/rainbow.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --scene 4 --speed 30; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#303030"
+                            }
+                        }
+                    },
+                    "13": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "48%",
+                                "icon": "",
+                                "keys": "",
+                                "write": "",
+                                "command": "/home/sam/.local/bin/lights-deck-sync",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "middle",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 24,
+                                "background_color": "#202020"
+                            }
+                        }
+                    },
+                    "14": {
+                        "state": 0,
+                        "states": {
+                            "0": {
+                                "text": "Bright -",
+                                "icon": "/home/sam/Pictures/icons/fontawesome/svgs/solid/minus.svg",
+                                "keys": "",
+                                "write": "",
+                                "command": "sh -c '/home/sam/.local/bin/lights-ctl set office --room --brightness -10; /home/sam/.local/bin/lights-deck-sync'",
+                                "brightness_change": 0,
+                                "switch_page": 0,
+                                "switch_state": 0,
+                                "text_vertical_align": "bottom",
+                                "text_horizontal_align": "center",
+                                "font": "/usr/share/fonts/TTF/Roboto-Black.ttf",
+                                "font_color": "#ffffff",
+                                "font_size": 14,
+                                "background_color": "#8a6800"
                             }
                         }
                     }
